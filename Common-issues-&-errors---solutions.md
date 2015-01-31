@@ -9,4 +9,4 @@ This could be due to that the theme is caching the plugins files. If any of the 
 * billmatecardpay
 * billmateinvoice
 
-If the theme requires them, they will be automatically added again. Try to delete the followin
+If the theme requires them, they will be automatically added again.
