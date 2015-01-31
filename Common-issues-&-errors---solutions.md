@@ -3,7 +3,7 @@ Here we describe common issues and errors that can occur, and also how to solve 
 ***
 
 #### The plugin can't load order state status.
-This could be due to that the theme is caching the plugins files. If any of the following folders exist in the path /themes/*active_theme*/modules/ they should be deleted:
+This could be due to that the theme is caching the plugins files. If any of the following folders exist in the path /themes/_**active_theme**_/modules/ they should be deleted:
 * billmatepartpayment
 * billmatebank
 * billmatecardpay
